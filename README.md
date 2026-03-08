@@ -1,38 +1,23 @@
-# bases
+# Curso Básico de Vue.js
 
-This template should help get you started developing with Vue 3 in Vite.
+Este repositorio contiene el código fuente y los ejemplos prácticos de un curso introductorio a Vue.js. Está diseñado para enseñar los fundamentos esenciales del framework de una manera rápida y sencilla.
 
-## Recommended IDE Setup
+## 📝 Sobre el Curso
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+Aquí encontrarás ejemplos de componentes, manejo de estado, directivas y más, todo explicado en el post complementario.
 
-## Recommended Browser Setup
+🔗 **Tutorial completo:** [Vue Básico en 30 minutos: Qué es Vue, para qué nos sirve y ejemplos de Vue](https://www.desarrollolibre.net/blog/vue/vue-basico-en-30-minutos-que-es-vue-para-que-nos-sirve-y-ejemplos-de-vue)
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+## 📚 Material Adicional
 
-## Customize configuration
+Si quieres profundizar más y apoyar el contenido, puedes adquirir el libro dedicado a los primeros pasos con esta tecnología:
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+📖 **Libro:** [Primeros pasos con Vue](https://www.desarrollolibre.net/libros/primeros-pasos-con-vue)
 
-## Project Setup
+## 🚀 Cómo usar este repositorio
 
-```sh
-npm install
-```
+1. Clona este repositorio.
+2. Instala las dependencias con `npm install`.
+3. Ejecuta el servidor de desarrollo con `npm run dev`.
 
-### Compile and Hot-Reload for Development
-
-```sh
-npm run dev
-```
-
-### Compile and Minify for Production
-
-```sh
-npm run build
-```
+¡Disfruta aprendiendo Vue!
